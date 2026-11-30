@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment-1.outputs.page_url || steps.deployment-2.outputs.page_url || steps.deployment.outputs.page_url }}
     
     steps:
     - name: Checkout
@@ -63,6 +63,31 @@ jobs:
         echo "Timed out waiting for the github-pages artifact." >&2
         exit 1
 
-    - name: Deploy to GitHub Pages
+    # The artifact metadata API can briefly lag behind the upload, which makes
+    # deploy-pages fail with "No artifacts named github-pages". Retry a few
+    # times to ride out this eventual-consistency window.
+    - name: Deploy to GitHub Pages (attempt 1)
+      id: deployment-1
+      continue-on-error: true
+      uses: actions/deploy-pages@v5
+
+    - name: Wait before retry
+      if: steps.deployment-1.outcome == 'failure'
+      shell: bash
+      run: sleep 15
+
+    - name: Deploy to GitHub Pages (attempt 2)
+      id: deployment-2
+      if: steps.deployment-1.outcome == 'failure'
+      continue-on-error: true
+      uses: actions/deploy-pages@v5
+
+    - name: Wait before final retry
+      if: steps.deployment-1.outcome == 'failure' && steps.deployment-2.outcome == 'failure'
+      shell: bash
+      run: sleep 30
+
+    - name: Deploy to GitHub Pages (attempt 3)
       id: deployment
+      if: steps.deployment-1.outcome == 'failure' && steps.deployment-2.outcome == 'failure'
       uses: actions/deploy-pages@v5
