@@ -1,5 +1,6 @@
 {
   "nav": {
+    "languages_list": {"en": "English", "de": "Deutsch", "jp": "日本語", "zh": "中文"},
     "home": "ホーム",
     "projects": "プロジェクト",
     "certifications": "資格",
@@ -15,31 +16,36 @@
     "rosalind": "Rosalind"
   },
   "common": {
-    "back": "Back",
-    "ecosystem_title": "Victoria Project Ecosystem",
-    "ecosystem_desc": "The Victoria Project ecosystem brings together a set of innovative solutions focused on artificial intelligence and automation."
+    "ecosystem_core": "中心：Victoria",
+    "ecosystem_intro": "中心にあるのは私のプロジェクトVictoria。その周囲には、彼女のエコシステムを構成するプロジェクトが並びます。それぞれに固有の役割があります：インフラ、AIの構成要素、あるいは具体的なアプリケーションです。",
+    "ecosystem_zone_ia": "AIと自動化",
+    "ecosystem_zone_software": "ソフトウェアとツール",
+    "ecosystem_hint": "プロジェクトにカーソルを合わせるかクリックすると、エコシステム内での役割がわかります。",
+    "back": "戻る",
+    "ecosystem_title": "Victoria Project エコシステム",
+    "ecosystem_desc": "Victoria Projectエコシステムは、人工知能と自動化に焦点を当てた革新的なソリューション群です。"
   },
   "home": {
     "greeting": "こんにちは、",
-    "subtitle": "コンピュータサイエンス専攻学生",
-    "description": "私はAI、ウェブ開発、そして新技術に情熱を持っています。日々、教育研究者になるために新しいアイデアを学び、探求しています。",
+    "subtitle": "バイオインフォマティクス修士1年",
+    "description": "バイオインフォマティクスと疫学に情熱を持ち、生物データと集団動態を分析して、病気の広がりをより深く理解し予測することを目指しています。",
     "view_projects": "プロジェクトを見る",
     "learn_more": "詳細を見る",
     "view_project": "Victoriaプロジェクトを見る"
   },
   "about": {
     "title": "コードを理解し、<br/> <span class=\"gradient-text\">世界を解読する。</span>",
-    "subtitle": "アルゴリズムと人文科学の架け橋を築きます。国際的な志を持つ<strong class=\"text-dark\">未来の教育研究者</strong>です。",
+    "subtitle": "コンピュータサイエンスと生命科学の橋渡しをします。<strong class=\"text-dark\">バイオインフォマティクス修士1年</strong>で、特に疫学と公衆衛生を専門としています。",
     "vision": {
       "title": "ビジョン",
       "p1": "コンピュータサイエンスは冷たくバイナリなものと思われがちですが、私にとっては世界の複雑さを観察するための<strong>レンズ</strong>です。",
-      "p2": "<span class=\"text-blue\">社会学</span>がアルゴリズムの利用を照らし、<span class=\"text-emerald\">地政学</span>がデータフローを説明するような、学際的なアプローチを信じています。"
+      "p2": "<span class=\"text-blue\">バイオインフォマティクス</span>が生物学を照らし、<span class=\"text-emerald\">疫学</span>が病気の広がりを理解し予測するのに役立つ、学際的なアプローチを信じています。"
     },
     "parcours": {
       "title": "経歴",
-      "p1": "現在、<strong class=\"text-dark\">モンペリエIUTのコンピュータサイエンス3年生</strong>で、アルゴリズムと複雑なシステムを専門としています。",
-      "p2": "将来の目標は<span class=\"text-blue\">バイオインフォマティクスの修士課程</span>に進み、コンピュータサイエンスと生命科学を組み合わせて生体データを分析することです。",
-      "p3": "並行して、機械学習とその実践的な応用を探求するために<span class=\"text-emerald\">個人用AI</span>を開発しています。"
+      "p1": "現在、<strong class=\"text-dark\">バイオインフォマティクス修士課程1年（M1）</strong>に在籍しています。<strong class=\"text-dark\">モンペリエIUTのコンピュータサイエンス学士</strong>と<strong class=\"text-dark\">モンペリエIAEのL3 MTS</strong>の複数学位を経て、生物データ解析と複雑系のモデリングを専門としています。",
+      "p2": "専門は<span class=\"text-blue\">疫学に応用するバイオインフォマティクス</span>です。ゲノムデータと集団動態を分析し、病気の広がりをより深く理解し、監視し、予測します。",
+      "p3": "並行して、機械学習とその公衆衛生への応用を探求するために<span class=\"text-emerald\">個人用AI</span>を開発しています。"
     },
     "international": {
       "title": "国際的な野心",
@@ -56,8 +62,12 @@
       "cinema": "映画"
     }
   },
+  "ecosystem": {"core_tag": "中心プロジェクト", "core_desc": "Victoriaはエコシステムの中心です。ローカルでモジュール式のAIアシスタントであり、他のプロジェクトがこのアプローチを拡張します。それぞれが構成要素、アプリケーション、またはインフラを探求しています。", "roles": {"project-13": {"tag": "インフラ", "desc": "LoomはデータとMLのパイプラインを自動化します。エコシステムのモデルを支える産業化のロジックです。"}, "project-6": {"tag": "AIの構成要素 · ビジョン", "desc": "Img Classifierは畳み込みニューラルネットワークを探求します。再利用可能なAIモデルの例となる視覚機能です。"}, "project-1779285718375": {"tag": "アプリケーション", "desc": "Yomuは同じAIアプローチから生まれた完成品です。エコシステムの構成要素を実践するライトノベル翻訳ツールです。"}}},
+
+  "all_categories": "すべてのカテゴリ",
   "projects": {
     "title": "プロジェクト",
+    "subtitle": "アイデアから実現まで、私のプロジェクトを時系列で紹介します。",
     "back_to_projects": "← プロジェクト一覧に戻る",
     "description": "概要",
     "features": "主な機能",
@@ -99,6 +109,7 @@
     "video_not_supported": "お使いのブラウザはビデオタグをサポートしていません。",
     "image_alt": "プロジェクト画像",
     "items": {
+      "project-15": {"description": "クラウド監視と安全なオーケストレーションのシステム。", "longDescription": "Cloud Sentinelは、KubernetesとTerraformを用いたクラウドサービスの完全な監視インフラです。自動化されたCI/CDパイプライン、AIベースの侵入検知システム、インシデント管理のための操作インターフェースを含みます。", "context": "BUT 3の専門プロジェクトで、システム管理と複雑なプロジェクトの遂行に焦点を当てています。", "personalContribution": "DevOpsリード兼プロジェクトマネージャー。Infrastructure as Code（IaC）スクリプトを設計し、ISO/IEC 25010品質標準を適用して6人のチームを統括しました。", "duration": "6か月（年間プロジェクト）。", "startDate": "2025年9月", "endDate": "2026年3月", "features": {"0": "Kubernetesによるマイクロサービスのオーケストレーション", "1": "GitHub ActionsとTerraformによる自動デプロイ（CI/CD）", "2": "PrometheusとGrafanaによるリアルタイム監視"}},
       "project-1": {
         "description": "CodeTonFuturは、コンピュータサイエンスに焦点を当てた科学普及サイトです。",
         "longDescription": "このプロジェクトは、Vue.js、TypeScript、Viteなどの最新技術の使用を実証する完全なウェブアプリケーションです。このアプリケーションは、スムーズで高性能なユーザーエクスペリエンスを提供します。",

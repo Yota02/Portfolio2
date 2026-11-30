@@ -1,5 +1,6 @@
 {
   "nav": {
+    "languages_list": {"en": "English", "de": "Deutsch", "jp": "日本語", "zh": "中文"},
     "home": "Accueil",
     "projects": "Projets",
     "certifications": "Certifications",
@@ -44,25 +45,25 @@
   },
   "home": {
     "greeting": "Bonjour, je suis",
-    "subtitle": "Étudiant en BUT Informatique & L3 MTS",
-    "description": "Je suis passionné par l'IA, le développement web et les technologies émergentes. Chaque jour, j'apprends et j'explore de nouvelles idées pour devenir enseignant-chercheur.",
+    "subtitle": "Étudiant en Master 1 Bioinformatique",
+    "description": "Passionné par la bioinformatique et l'épidémiologie, j'explore les données biologiques et les dynamiques de population pour mieux comprendre et anticiper la propagation des maladies.",
     "view_projects": "Voir mes projets",
     "learn_more": "En savoir plus",
     "view_project": "Voir le projet Victoria"
   },
   "about": {
     "title": "Comprendre le code. <br/> <span class=\"gradient-text\">Décrypter le monde.</span>",
-    "subtitle": "Je construis des ponts entre l'algorithmique et les sciences humaines. <strong class=\"text-dark\">Futur enseignant-chercheur</strong> avec une vocation internationale.",
+    "subtitle": "Je construis des ponts entre l'algorithmique et les sciences du vivant. <strong class=\"text-dark\">Étudiant en Master 1 Bioinformatique</strong>, avec une spécialisation en épidémiologie et santé publique.",
     "vision": {
       "title": "Ma Vision",
       "p1": "L'informatique est souvent perçue comme froide et binaire. Pour moi, elle est une <strong>lentille</strong> pour observer la complexité du monde.",
-      "p2": "Je crois en une approche interdisciplinaire où la <span class=\"text-blue\">sociologie</span> éclaire l'usage des algorithmes et où la <span class=\"text-emerald\">géopolitique</span> explique les flux de données."
+      "p2": "Je crois en une approche interdisciplinaire où la <span class=\"text-blue\">bioinformatique</span> éclaire la biologie et où l'<span class=\"text-emerald\">épidémiologie</span> aide à comprendre et anticiper la propagation des maladies."
     },
     "parcours": {
       "title": "Mon Parcours",
-      "p1": "Actuellement en <strong class=\"text-dark\">3ème année de BUT Informatique à l'IUT de Montpellier</strong> et en double diplomation <strong class=\"text-dark\">L3 MTS à l'IAE de Montpellier</strong>, je me spécialise dans l'algorithmique et les systèmes complexes.",
-      "p2": "Mon objectif est de poursuivre en <span class=\"text-blue\">Master Bioinformatique</span>, où je pourrai allier informatique et sciences du vivant pour analyser des données biologiques.",
-      "p3": "Parallèlement, je développe une <span class=\"text-emerald\">IA personnelle</span> pour explorer le Machine Learning et ses applications pratiques."
+      "p1": "Actuellement en <strong class=\"text-dark\">Master 1 Bioinformatique</strong>, après un <strong class=\"text-dark\">BUT Informatique à l'IUT de Montpellier</strong> et une double diplomation <strong class=\"text-dark\">L3 MTS à l'IAE de Montpellier</strong>, je me spécialise dans l'analyse de données biologiques et la modélisation des systèmes complexes.",
+      "p2": "Ma spécialité est la <span class=\"text-blue\">bioinformatique appliquée à l'épidémiologie</span> : analyser les données génomiques et les dynamiques de population pour mieux comprendre, suivre et anticiper la propagation des maladies.",
+      "p3": "Parallèlement, je développe une <span class=\"text-emerald\">IA personnelle</span> pour explorer le Machine Learning et ses applications en santé publique."
     },
     "international": {
       "title": "Ambition Internationale",
@@ -79,8 +80,10 @@
       "cinema": "Cinéma"
     }
   },
+  "all_categories": "Toutes les catégories",
   "projects": {
     "title": "Mes Projets",
+    "subtitle": "Explorez mes projets, de l'idée à la réalisation, classés chronologiquement.",
     "back_to_projects": "← Retour aux projets",
     "description": "Description",
     "context": "Contexte",

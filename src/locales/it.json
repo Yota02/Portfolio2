@@ -1,5 +1,6 @@
 {
   "nav": {
+    "languages_list": {"en": "English", "de": "Deutsch", "jp": "日本語", "zh": "中文"},
     "home": "Home",
     "projects": "Progetti",
     "certifications": "Certificazioni",
@@ -15,31 +16,36 @@
     "rosalind": "Rosalind"
   },
   "common": {
-    "back": "Back",
-    "ecosystem_title": "Victoria Project Ecosystem",
-    "ecosystem_desc": "The Victoria Project ecosystem brings together a set of innovative solutions focused on artificial intelligence and automation."
+    "ecosystem_core": "Nucleo: Victoria",
+    "ecosystem_intro": "Al centro, il mio progetto Victoria. Attorno, i progetti che gravitano nel suo ecosistema — ognuno con la propria logica: l'infrastruttura, un componente di IA o un'applicazione concreta.",
+    "ecosystem_zone_ia": "IA e Automazione",
+    "ecosystem_zone_software": "Software e Strumenti",
+    "ecosystem_hint": "Passa il mouse o clicca su un progetto per scoprire il suo ruolo nell'ecosistema.",
+    "back": "Indietro",
+    "ecosystem_title": "Ecosistema Victoria Project",
+    "ecosystem_desc": "L'ecosistema Victoria Project riunisce un insieme di soluzioni innovative incentrate sull'intelligenza artificiale e l'automazione."
   },
   "home": {
     "greeting": "Ciao, sono",
-    "subtitle": "Studente in Informatica",
-    "description": "Sono appassionato di IA, sviluppo web e tecnologie emergenti. Ogni giorno imparo ed esploro nuove idee per diventare un insegnante-ricercatore.",
+    "subtitle": "Studente del Master 1 in Bioinformatica",
+    "description": "Appassionato di bioinformatica ed epidemiologia, esploro dati biologici e dinamiche di popolazione per comprendere e anticipare meglio la diffusione delle malattie.",
     "view_projects": "Vedi i miei progetti",
     "learn_more": "Saperne di più",
     "view_project": "Vedi il progetto Victoria"
   },
   "about": {
     "title": "Comprendere il codice. <br/> <span class=\"gradient-text\">Decifrare il mondo.</span>",
-    "subtitle": "Costruisco ponti tra l'algoritmica e le scienze umane. <strong class=\"text-dark\">Futuro insegnante-ricercatore</strong> con una vocazione internazionale.",
+    "subtitle": "Costruisco ponti tra l'informatica e le scienze della vita. <strong class=\"text-dark\">Studente del Master 1 in Bioinformatica</strong>, con una specializzazione in epidemiologia e salute pubblica.",
     "vision": {
       "title": "La mia Visione",
       "p1": "L'informatica è spesso percepita come fredda e binaria. Per me, è una <strong>lente</strong> per osservare la complessità del mondo.",
-      "p2": "Credo in un approccio interdisciplinare dove la <span class=\"text-blue\">sociologia</span> illumina l'uso degli algoritmi e dove la <span class=\"text-emerald\">geopolitica</span> spiega i flussi di dati."
+      "p2": "Credo in un approccio interdisciplinare dove la <span class=\"text-blue\">bioinformatica</span> illumina la biologia e l'<span class=\"text-emerald\">epidemiologia</span> aiuta a comprendere e anticipare la diffusione delle malattie."
     },
     "parcours": {
       "title": "Il mio Percorso",
-      "p1": "Attualmente al <strong class=\"text-dark\">3° anno di informatica all'IUT di Montpellier</strong>, mi sto specializzando in algoritmi e sistemi complessi.",
-      "p2": "Il mio obiettivo è proseguire con un <span class=\"text-blue\">Master in Bioinformatica</span>, dove combinerò l'informatica e le scienze della vita per analizzare dati biologici.",
-      "p3": "In parallelo, sto sviluppando una <span class=\"text-emerald\">IA personale</span> per esplorare l'apprendimento automatico e le sue applicazioni pratiche."
+      "p1": "Attualmente al <strong class=\"text-dark\">primo anno del Master in Bioinformatica (M1)</strong>, dopo una <strong class=\"text-dark\">laurea in informatica all'IUT di Montpellier</strong> e un doppio titolo <strong class=\"text-dark\">L3 MTS all'IAE di Montpellier</strong>, mi specializzo nell'analisi dei dati biologici e nella modellizzazione dei sistemi complessi.",
+      "p2": "La mia specialità è la <span class=\"text-blue\">bioinformatica applicata all'epidemiologia</span>: analizzare dati genomici e dinamiche di popolazione per comprendere, monitorare e anticipare la diffusione delle malattie.",
+      "p3": "In parallelo, sto sviluppando una <span class=\"text-emerald\">IA personale</span> per esplorare l'apprendimento automatico e le sue applicazioni nella sanità pubblica."
     },
     "international": {
       "title": "Ambizione Internazionale",
@@ -56,8 +62,12 @@
       "cinema": "Cinema"
     }
   },
+  "ecosystem": {"core_tag": "Il progetto centrale", "core_desc": "Victoria è il cuore dell'ecosistema: un assistente IA locale e modulare. Gli altri progetti proseguono questo approccio — ognuno esplora un componente, un'applicazione o l'infrastruttura.", "roles": {"project-13": {"tag": "Infrastruttura", "desc": "Loom automatizza le pipeline di dati e di ML: la logica di industrializzazione dietro i modelli dell'ecosistema."}, "project-6": {"tag": "Componente IA · Visione", "desc": "Img Classifier esplora le reti neurali convoluzionali: una capacità di visione, esempio di modello IA riutilizzabile."}, "project-1779285718375": {"tag": "Applicazione", "desc": "Yomu è un prodotto finito nato dallo stesso approccio IA: un traduttore di light novel che mette in pratica i componenti dell'ecosistema."}}},
+
+  "all_categories": "Tutte le categorie",
   "projects": {
     "title": "I miei Progetti",
+    "subtitle": "Esplora i miei progetti, dall'idea alla realizzazione, in ordine cronologico.",
     "back_to_projects": "← Torna ai progetti",
     "description": "Descrizione",
     "features": "Funzionalità",
@@ -99,6 +109,7 @@
     "video_not_supported": "Il tuo browser non supporta il tag video.",
     "image_alt": "Immagine del progetto",
     "items": {
+      "project-15": {"description": "Sistema di monitoraggio cloud e orchestrazione sicura.", "longDescription": "Cloud Sentinel è un'infrastruttura completa per il monitoraggio dei servizi cloud con Kubernetes e Terraform. Il progetto include una catena CI/CD automatizzata, un sistema di rilevamento delle intrusioni basato sull'IA e un'interfaccia di controllo per la gestione degli incidenti.", "context": "Progetto di specializzazione del BUT 3 incentrato sull'amministrazione di sistema e la conduzione di un progetto complesso.", "personalContribution": "Lead DevOps e project manager. Ho progettato gli script di Infrastructure as Code (IaC) e coordinato il team di 6 persone applicando gli standard di qualità ISO/IEC 25010.", "duration": "6 mesi (progetto annuale).", "startDate": "Settembre 2025", "endDate": "Marzo 2026", "features": {"0": "Orchestrazione di microservizi con Kubernetes", "1": "Distribuzione automatizzata (CI/CD) con GitHub Actions e Terraform", "2": "Monitoraggio in tempo reale con Prometheus e Grafana"}},
       "project-1": {
         "description": "CodeTonFutur è un sito di divulgazione scientifica incentrato sull'informatica.",
         "longDescription": "Questo progetto è un'applicazione web completa che dimostra l'uso di tecnologie moderne come Vue.js, TypeScript e Vite. L'applicazione offre un'esperienza utente fluida e performante.",
@@ -114,7 +125,7 @@
       },
       "project-2": {
         "description": "Piattaforma dedicata alle sfide Capture The Flag (CTF) in cybersicurezza.",
-        "longDescription": "Break The Code is an interactive platform for Capture The Flag (CTF) challenges in cybersecurity, developed as part of an associative project at the IUT.",
+        "longDescription": "Break The Code è una piattaforma web interattiva per esercitarsi nella cybersicurezza. Ospita diverse sfide, dallo sfruttamento di vulnerabilità web all'analisi di reti. La piattaforma gestisce gli utenti, il monitoraggio dei punteggi (scoreboard) e il deployment dinamico di ambienti vulnerabili tramite Docker.",
         "startDate": "Settembre 2024",
         "endDate": "Gennaio 2025",
         "features": {

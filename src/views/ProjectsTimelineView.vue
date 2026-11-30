@@ -151,7 +151,7 @@ const getLogoSrc = (project: any) => {
 
 <template>
   <div class="timeline-container">
-    <div class="max-w-6xl mx-auto px-4 py-16">
+    <div class="timeline-page max-w-6xl px-4 py-16">
       
       <!-- Premium Header Section -->
       <header class="header-section reveal-up">
@@ -386,6 +386,13 @@ const getLogoSrc = (project: any) => {
   background: var(--color-background);
   transition: background 0.5s ease;
   overflow-x: hidden;
+}
+
+/* Keep the timeline column centered on the page.
+   Set explicitly so it stays centered regardless of the global reset. */
+.timeline-page {
+  margin-inline: auto;
+  width: 100%;
 }
 
 /* Header styling */

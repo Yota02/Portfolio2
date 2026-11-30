@@ -1,5 +1,6 @@
 {
   "nav": {
+    "languages_list": {"en": "English", "de": "Deutsch", "jp": "日本語", "zh": "中文"},
     "home": "Home",
     "projects": "Projects",
     "certifications": "Certifications",
@@ -44,25 +45,25 @@
   },
   "home": {
     "greeting": "Hello, I am",
-    "subtitle": "Computer Science & Management Student (BUT & L3 MTS)",
-    "description": "I am passionate about AI, web development and emerging technologies. Every day, I learn and explore new ideas to become a teacher-researcher.",
+    "subtitle": "Master's Student in Bioinformatics (M1)",
+    "description": "Passionate about bioinformatics and epidemiology, I explore biological data and population dynamics to better understand and anticipate the spread of diseases.",
     "view_projects": "View my projects",
     "learn_more": "Learn more",
     "view_project": "View project Victoria"
   },
   "about": {
     "title": "Understand the code. <br/> <span class=\"gradient-text\">Decrypt the world.</span>",
-    "subtitle": "I build bridges between algorithms and human sciences. <strong class=\"text-dark\">Future teacher-researcher</strong> with an international vocation.",
+    "subtitle": "I build bridges between computer science and life sciences. <strong class=\"text-dark\">Master's student in Bioinformatics (M1)</strong>, with a specialisation in epidemiology and public health.",
     "vision": {
       "title": "My Vision",
       "p1": "Computer science is often perceived as cold and binary. For me, it is a <strong>lens</strong> to observe the complexity of the world.",
-      "p2": "I believe in an interdisciplinary approach where <span class=\"text-blue\">sociology</span> enlightens the use of algorithms and where <span class=\"text-emerald\">geopolitics</span> explains data flows."
+      "p2": "I believe in an interdisciplinary approach where <span class=\"text-blue\">bioinformatics</span> enlightens biology and <span class=\"text-emerald\">epidemiology</span> helps understand and anticipate the spread of diseases."
     },
     "parcours": {
       "title": "My Journey",
-      "p1": "Currently in my <strong class=\"text-dark\">3rd year of computer science at the IUT of Montpellier</strong> and in a double degree <strong class=\"text-dark\">L3 MTS at IAE Montpellier</strong>, I specialize in algorithms and complex systems.",
-      "p2": "My goal is to pursue a <span class=\"text-blue\">Master's in Bioinformatics</span>, where I will combine computer science and life sciences to analyze biological data.",
-      "p3": "In parallel, I am developing a <span class=\"text-emerald\">personal AI</span> to explore Machine Learning and its practical applications."
+      "p1": "Currently in the first year of my <strong class=\"text-dark\">Master's in Bioinformatics (M1)</strong>, after a <strong class=\"text-dark\">Bachelor's in Computer Science at the IUT of Montpellier</strong> and a double degree <strong class=\"text-dark\">L3 MTS at IAE Montpellier</strong>, I specialize in biological data analysis and complex systems modelling.",
+      "p2": "My focus is <span class=\"text-blue\">bioinformatics applied to epidemiology</span>: analysing genomic data and population dynamics to better understand, monitor and anticipate the spread of diseases.",
+      "p3": "In parallel, I am developing a <span class=\"text-emerald\">personal AI</span> to explore Machine Learning and its applications in public health."
     },
     "international": {
       "title": "International Ambition",
@@ -79,8 +80,10 @@
       "cinema": "Cinema"
     }
   },
+  "all_categories": "All categories",
   "projects": {
     "title": "My Projects",
+    "subtitle": "Explore my projects, from idea to completion, ordered chronologically.",
     "back_to_projects": "← Back to projects",
     "description": "Description",
     "features": "Features",
@@ -344,6 +347,9 @@
       "project-15": {
         "description": "Cloud monitoring and secure orchestration system.",
         "longDescription": "Cloud Sentinel is a complete infrastructure for monitoring cloud services using Kubernetes and Terraform. The project includes an automated CI/CD chain, an AI-based intrusion detection system, and a steering interface for incident management.",
+      "context": "BUT 3 specialization project focused on system administration and managing a complex project.",
+      "personalContribution": "DevOps Lead and Project Manager. I designed the Infrastructure as Code (IaC) scripts and coordinated the team of 6 people while applying ISO/IEC 25010 quality standards.",
+      "duration": "6 months (annual project).",
         "startDate": "September 2025",
         "endDate": "March 2026",
         "features": {

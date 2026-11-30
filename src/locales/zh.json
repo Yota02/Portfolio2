@@ -1,5 +1,6 @@
 {
   "nav": {
+    "languages_list": {"en": "English", "de": "Deutsch", "jp": "日本語", "zh": "中文"},
     "home": "首页",
     "projects": "项目",
     "certifications": "证书",
@@ -15,31 +16,36 @@
     "rosalind": "Rosalind"
   },
   "common": {
-    "back": "Back",
-    "ecosystem_title": "Victoria Project Ecosystem",
-    "ecosystem_desc": "The Victoria Project ecosystem brings together a set of innovative solutions focused on artificial intelligence and automation."
+    "ecosystem_core": "核心：Victoria",
+    "ecosystem_intro": "中心是我的 Victoria 项目。周围是围绕其生态系统运转的项目——每个都有自己的逻辑：基础设施、AI 组件或具体应用。",
+    "ecosystem_zone_ia": "AI 与自动化",
+    "ecosystem_zone_software": "软件与工具",
+    "ecosystem_hint": "将鼠标悬停在项目上或点击项目，了解它在生态系统中的角色。",
+    "back": "返回",
+    "ecosystem_title": "Victoria Project 生态系统",
+    "ecosystem_desc": "Victoria Project 生态系统汇集了一系列专注于人工智能与自动化的创新解决方案。"
   },
   "home": {
     "greeting": "你好，我是",
-    "subtitle": "计算机科学系学生",
-    "description": "我热衷于人工智能、Web 开发和新兴技术。每天，我都在学习和探索新想法，立志成为一名教师研究员。",
+    "subtitle": "生物信息学硕士一年级",
+    "description": "我热衷于生物信息学与流行病学，探索生物数据和群体动态，以更好地理解和预测疾病的传播。",
     "view_projects": "查看我的项目",
     "learn_more": "了解更多",
     "view_project": "查看 Victoria 项目"
   },
   "about": {
     "title": "理解代码。<br/> <span class=\"gradient-text\">解读世界。</span>",
-    "subtitle": "我在算法与人文学科之间架起桥梁。<strong class=\"text-dark\">未来的教师研究员</strong>，具有国际视野。",
+    "subtitle": "我在计算机科学与生命科学之间架起桥梁。<strong class=\"text-dark\">生物信息学硕士一年级学生</strong>，专注于流行病学与公共卫生。",
     "vision": {
       "title": "我的愿景",
       "p1": "计算机科学常被认为是冰冷且二进制的。对我而言，它是观察世界复杂性的<strong>镜头</strong>。",
-      "p2": "我信奉跨学科方法，通过<span class=\"text-blue\">社会学</span>启发算法的使用，通过<span class=\"text-emerald\">地缘政治</span>解释数据流。"
+      "p2": "我信奉跨学科方法：让<span class=\"text-blue\">生物信息学</span>照亮生物学，让<span class=\"text-emerald\">流行病学</span>帮助理解和预测疾病的传播。"
     },
     "parcours": {
       "title": "我的历程",
-      "p1": "目前在<strong class=\"text-dark\">蒙彼利埃 IUT 攻读计算机科学三年级</strong>，专注于算法和复杂系统。",
-      "p2": "我的目标是攻读<span class=\"text-blue\">生物信息学硕士</span>，结合计算机科学和生命科学来分析生物数据。",
-      "p3": "与此同时，我正在开发一个<span class=\"text-emerald\">个人 AI</span>，以探索机器学习及其实际应用。"
+      "p1": "目前就读于<strong class=\"text-dark\">生物信息学硕士一年级（M1）</strong>。此前获得<strong class=\"text-dark\">蒙彼利埃 IUT 计算机科学学士</strong>及<strong class=\"text-dark\">蒙彼利埃 IAE 的 L3 MTS</strong>双学位，专注于生物数据分析与复杂系统建模。",
+      "p2": "我的专长是<span class=\"text-blue\">应用于流行病学的生物信息学</span>：分析基因组数据和群体动态，以更好地理解、监测和预测疾病的传播。",
+      "p3": "与此同时，我正在开发一个<span class=\"text-emerald\">个人 AI</span>，以探索机器学习及其在公共卫生中的应用。"
     },
     "international": {
       "title": "国际抱负",
@@ -56,8 +62,12 @@
       "cinema": "电影"
     }
   },
+  "ecosystem": {"core_tag": "核心项目", "core_desc": "Victoria 是生态系统的核心：一个本地、模块化的 AI 助手。其他项目延续了这一思路——每个都探索一个组件、一个应用或基础设施。", "roles": {"project-13": {"tag": "基础设施", "desc": "Loom 自动化数据与机器学习流水线：这是生态系统模型背后的工业化逻辑。"}, "project-6": {"tag": "AI 组件 · 视觉", "desc": "Img Classifier 探索卷积神经网络：一种视觉能力，也是可复用 AI 模型的示例。"}, "project-1779285718375": {"tag": "应用", "desc": "Yomu 是同一 AI 思路下诞生的成品：一个轻小说翻译器，将生态系统的组件付诸实践。"}}},
+
+  "all_categories": "所有类别",
   "projects": {
     "title": "我的项目",
+    "subtitle": "按时间顺序探索我的项目，从构思到实现。",
     "back_to_projects": "← 返回项目",
     "description": "描述",
     "features": "功能",
@@ -99,6 +109,7 @@
     "video_not_supported": "您的浏览器不支持 video 标签。",
     "image_alt": "项目图片",
     "items": {
+      "project-15": {"description": "云监控与安全编排系统。", "longDescription": "Cloud Sentinel 是一个使用 Kubernetes 和 Terraform 构建的完整云服务监控基础设施。项目包含自动化 CI/CD 流水线、基于 AI 的入侵检测系统以及用于事件管理的操作界面。", "context": "BUT 3 专业化项目，聚焦系统管理与复杂项目执行。", "personalContribution": "DevOps 负责人兼项目经理。我设计了基础设施即代码（IaC）脚本，并按照 ISO/IEC 25010 质量标准协调 6 人团队。", "duration": "6 个月（年度项目）。", "startDate": "2025 年 9 月", "endDate": "2026 年 3 月", "features": {"0": "使用 Kubernetes 编排微服务", "1": "使用 GitHub Actions 和 Terraform 进行自动化部署（CI/CD）", "2": "使用 Prometheus 和 Grafana 进行实时监控"}},
       "project-1": {
         "description": "CodeTonFutur 是一个专注于计算机科学的科学普及网站。",
         "longDescription": "该项目是一个完整的 Web 应用程序，展示了 Vue.js、TypeScript 和 Vite 等现代技术的使用。该应用程序提供流畅且高性能的用户体验。",
