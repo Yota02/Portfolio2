@@ -169,12 +169,6 @@ export const projects: Project[] = [
     "MMseqs2",
     "Streamlit"
   ],
-  metrics: [
-    { value: 33, labelKey: "projects.metrics.labels.query_sequences" },
-    { value: 26, labelKey: "projects.metrics.labels.unique_targets" },
-    { value: 7, labelKey: "projects.metrics.labels.snakemake_rules" },
-    { value: 2, labelKey: "projects.metrics.labels.target_databases" }
-  ],
   pipeline: [
     { lucide: "FileText", title: "projects.items.project-seqatlas.pipeline.0.title", description: "projects.items.project-seqatlas.pipeline.0.description" },
     { logo: "Snakemake", title: "projects.items.project-seqatlas.pipeline.1.title", description: "projects.items.project-seqatlas.pipeline.1.description" },
@@ -182,6 +176,56 @@ export const projects: Project[] = [
     { logo: "MMseqs2", title: "projects.items.project-seqatlas.pipeline.3.title", description: "projects.items.project-seqatlas.pipeline.3.description" },
     { logo: "Pandas", title: "projects.items.project-seqatlas.pipeline.4.title", description: "projects.items.project-seqatlas.pipeline.4.description" },
     { logo: "Streamlit", title: "projects.items.project-seqatlas.pipeline.5.title", description: "projects.items.project-seqatlas.pipeline.5.description" }
+  ]
+},
+  {
+  id: "project-sakana",
+  name: "Sakana",
+  description: "projects.items.project-sakana.description",
+  longDescription: "projects.items.project-sakana.longDescription",
+  context: "projects.items.project-sakana.context",
+  personalContribution: "projects.items.project-sakana.personalContribution",
+  duration: "projects.items.project-sakana.duration",
+  tags: [
+    "Python",
+    "Snakemake",
+    "Streamlit",
+    "MMseqs2",
+    "Pandas",
+    "Excel"
+  ],
+  images: [
+    "results.webp",
+    "home.webp",
+    "pipeline.webp"
+  ],
+  logo: "logo.webp",
+  category: "Bioinformatique",
+  purpose: "Personnel",
+  features: [
+    "projects.items.project-sakana.features.0",
+    "projects.items.project-sakana.features.1",
+    "projects.items.project-sakana.features.2",
+    "projects.items.project-sakana.features.3"
+  ],
+  links: {
+    demo: "",
+    github: "https://github.com/Yota02/projet_sakana_2"
+  },
+  folder: "Sakana",
+  startDate: "projects.items.project-sakana.startDate",
+  isOngoing: true,
+  newTech: [
+    "Snakemake",
+    "Streamlit"
+  ],
+  pipeline: [
+    { lucide: "FileText", title: "projects.items.project-sakana.pipeline.0.title", description: "projects.items.project-sakana.pipeline.0.description" },
+    { logo: "Snakemake", title: "projects.items.project-sakana.pipeline.1.title", description: "projects.items.project-sakana.pipeline.1.description" },
+    { lucide: "Dna", title: "projects.items.project-sakana.pipeline.2.title", description: "projects.items.project-sakana.pipeline.2.description" },
+    { logo: "MMseqs2", title: "projects.items.project-sakana.pipeline.3.title", description: "projects.items.project-sakana.pipeline.3.description" },
+    { logo: "Streamlit", title: "projects.items.project-sakana.pipeline.4.title", description: "projects.items.project-sakana.pipeline.4.description" },
+    { logo: "Excel", title: "projects.items.project-sakana.pipeline.5.title", description: "projects.items.project-sakana.pipeline.5.description" }
   ]
 },
   {
@@ -219,7 +263,8 @@ export const projects: Project[] = [
   },
   folder: "CodeTonFutur",
   startDate: "projects.items.project-1.startDate",
-  isOngoing: true,
+  endDate: "projects.items.project-1.endDate",
+  isOngoing: false,
   newTech: []
 },
   {
@@ -874,7 +919,8 @@ export const projects: Project[] = [
   },
   folder: "Codon",
   startDate: "projects.items.codon.startDate",
-  isOngoing: true,
+  endDate: "projects.items.codon.endDate",
+  isOngoing: false,
   newTech: []
 }
 ];

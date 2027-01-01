@@ -144,8 +144,9 @@
         "longDescription": "Ce projet est une application web complète visant à démocratiser l'informatique. J'ai utilisé Vue.js pour un frontend réactif et Flask pour un backend robuste. L'application propose des parcours pédagogiques structurés, des quiz interactifs et un chatbot IA pour répondre aux questions des apprenants en temps réel.",
         "context": "Projet personnel né d'une volonté de transmettre ma passion pour l'informatique. J'ai constaté que beaucoup de ressources étaient soit trop techniques, soit trop superficielles. J'ai donc conçu ce site pour offrir un juste milieu, en combinant théorie rigoureuse et pratique ludique.",
         "personalContribution": "En tant que développeur unique, j'ai assuré l'intégralité du cycle de vie du projet : analyse des besoins pédagogiques, conception de l'expérience utilisateur (UX/UI), développement full-stack, et déploiement. J'ai particulièrement travaillé sur l'intégration de l'API OpenAI pour le chatbot éducatif.",
-        "duration": "Développement continu depuis Avril 2025 (environ 80 heures de travail cumulées).",
+        "duration": "Avril 2025 – Septembre 2025 (environ 80 heures de travail cumulées).",
         "startDate": "Avril 2025",
+        "endDate": "Septembre 2025",
         "features": {
           "0": "Chatbot intelligent basé sur GPT pour l'assistance en direct",
           "1": "Exercices de programmation interactifs avec correction automatique",
@@ -429,7 +430,7 @@
         }
       },
       "project-seqatlas": {
-        "description": "Pipeline bioinformatique (Snakemake + MMseqs2) qui contextualise les séquences FASTA grâce aux métadonnées d'hôte, d'environnement et géographiques des séquences similaires dans les bases VIRE et MetaVR. Mis en production et lancé sur un cluster sur l'intégralité de la base VIRE.",
+        "description": "Pipeline bioinformatique de contextualisation de séquences pour la métagénomique virale : à partir d'un fichier FASTA, il retrouve les séquences similaires dans les bases VIRE et MetaVR et les relie à leurs métadonnées d'hôte, d'environnement et géographiques. Mis en production et exécuté sur un cluster contre l'intégralité de la base VIRE.",
         "longDescription": "Ce pipeline transforme un simple fichier FASTA en un jeu d'observations contextualisées. Le workflow Snakemake prédit les ORF (Prodigal-gv), recherche les équivalents par MMseqs2 dans les bases métagénomiques spécialisées VIRE et MetaVR, puis résout les liens vers les échantillons biologiques sources et harmonise leurs métadonnées (hôte, matrice, biome via les ontologies ENVO et SPIRE, coordonnées géographiques, taxonomie virale). Les résultats sont explorés dans une interface Streamlit interactive : carte géographique des sites de référence, distribution par hôte et par environnement, taxonomie virale, statistiques d'alignement et de couverture, avec filtres et exports. Le projet a été mis en production et le pipeline a été lancé sur un cluster de calcul contre la base VIRE complète.",
         "context": "Projet tutoré du Master 1 Bioinformatique (Université Claude Bernard Lyon 1), adossé au projet Virome Atlas et à la plateforme PRABI-AMSB. Il répond à un enjeu de la métagénomique environnementale : exploiter la « matière noire biologique » (séquences orphelines issues des bases spécialisées VIRE/MetaVR) en reliant chaque séquence d'intérêt à son contexte biologique, environnemental et géographique.",
         "personalContribution": "Contributeur principal de l'application Streamlit (pages Home, Databases, Run et Results : dépôt et validation du FASTA, paramétrage MMseqs2 avec aperçu de la commande en direct, suivi du run Snakemake, carte géographique et visualisations Plotly par hôte, environnement et taxonomie) et des services associés (gestion des runs, chargement et filtrage des résultats, catalogue des bases VIRE/MetaVR). Participation au workflow Snakemake d'annotation et de couverture, au déploiement sur cluster et à la documentation. Suite de tests pytest couvrant services et composants.",
@@ -451,13 +452,36 @@
           "5": { "title": "Exploration", "description": "Interface Streamlit : carte géographique, taxonomie virale, hôtes, environnements et exports." }
         }
       },
+      "project-sakana": {
+        "description": "Application no-code d'analyse eDNA : les biologistes y déposent leurs FASTQ paired-end et obtiennent une table taxonomique standardisée des espèces détectées, du nettoyage des reads à l'assignation taxonomique, avec comparaison possible de plusieurs combinaisons d'outils.",
+        "longDescription": "Sakana est une application no-code pilotant un workflow Snakemake modulaire pour l'analyse de données eDNA paired-end : nettoyage et assemblage (fastp + Cutadapt ou FASTX), déréplication et élimination des chimères, clustering OTU (VSEARCH/USEARCH) ou ASV (DADA2), filtres d'abondance et de témoins négatifs, puis assignation taxonomique (BLAST+ ou MMseqs2, complétée par le classifieur RDP au rang genre). Le pipeline compare plusieurs combinaisons d'outils et génère un classeur Excel standardisé à feuille unique. Il est multi-marqueurs (12S MiFish, COI poissons, 16S, 12S MiMammal, marqueurs personnalisés) et inclut la construction de bases de référence GenBank à partir de GBIF. Validé sur le jeu de démonstration public ENA PRJDB11136 et sur un run réel 16S mammifères (44 échantillons, 7,18 millions de reads finaux, 1766 OTU/ASV, 59,5 % de taxons assignés en 24 minutes).",
+        "context": "Dans le cadre des analyses d'ADN environnemental (eDNA), les données brutes FASTQ doivent être traitées pour identifier les espèces présentes. Sakana rend ce métabarcoding accessible sans ligne de commande, tout en permettant aux bioinformaticiens de comparer méthodiquement les outils (FASTX vs fastp, VSEARCH vs USEARCH vs DADA2, BLAST+ vs MMseqs2) avant de produire le résultat final standardisé.",
+        "personalContribution": "Concepteur et développeur unique : interface Streamlit en 5 onglets (données, pipeline, exécution, résultats/benchmark, bases GenBank), services Python (appairage automatique R1/R2, détection des témoins négatifs, construction et validation des configurations, suivi et annulation des runs), workflow Snakemake modulaire (QC, déréplication/chimères, OTU/ASV, filtres, taxonomie et consolidation Excel), scripts de construction de références via GBIF/NCBI, benchmarking archivé par run et suite de tests pytest.",
+        "duration": "Depuis novembre 2026 (projet personnel en cours).",
+        "startDate": "Novembre 2026",
+        "features": {
+          "0": "Interface no-code : import drag & drop des FASTQ paired-end, appairage automatique R1/R2 et détection des témoins négatifs (blancs)",
+          "1": "Workflow Snakemake modulaire et reproductible : nettoyage/assemblage, clustering OTU (VSEARCH) ou ASV (DADA2), filtres d'abondance, taxonomie BLAST+/MMseqs2 (+RDP)",
+          "2": "Benchmarking intégré : chaque run archive sa configuration, ses versions d'outils, ses métriques et son temps d'exécution ; comparaison des combinaisons dans l'interface",
+          "3": "Sortie standardisée resultats.xlsx (échantillon, OTU/ASV, abondance, assignation, couverture, identité, séquence) et construction de références GenBank via GBIF"
+        },
+        "pipeline": {
+          "0": { "title": "FASTQ paired-end", "description": "Import drag & drop, appairage automatique R1/R2 et détection des témoins négatifs (blancs)." },
+          "1": { "title": "Nettoyage & assemblage", "description": "fastp + Cutadapt (ou FASTX historique), filtre qualité Q30 et assemblage des paires." },
+          "2": { "title": "Clustering OTU/ASV", "description": "Déréplication, élimination des chimères, OTU VSEARCH/USEARCH ou ASV DADA2, filtres d'abondance et de blancs." },
+          "3": { "title": "Taxonomie", "description": "Assignation BLAST+ ou MMseqs2 contre la référence du marqueur (12S MiFish…), complétée par RDP au rang genre." },
+          "4": { "title": "Résultats & benchmark", "description": "Suivi en temps réel, comparaison des combinaisons d'outils et export resultats.xlsx standardisé." },
+          "5": { "title": "resultats.xlsx", "description": "Table taxonomique standardisée : échantillon, OTU/ASV, abondance, assignation, couverture, identité et séquence." }
+        }
+      },
       "codon": {
         "description": "Application web personnelle et privée de prise de notes en biologie.",
         "longDescription": "Codon est une application web auto-hébergée conçue pour collecter, organiser et retrouver facilement des notes de biologie (cours, schémas, images, vidéos YouTube). Elle dispose d'un éditeur de texte riche de type Notion (WYSIWYG avec TipTap), d'une recherche plein-texte FTS5 insensible aux accents et à la casse, et d'un système de fichiers pour les images et schémas uploadés.",
         "context": "Projet personnel né d'une volonté de centraliser mes cours et notes de biologie sous forme numérique interactive. Les solutions existantes étant soit trop lourdes soit inadaptées aux médias scientifiques et formules, j'ai conçu cet outil sur mesure.",
         "personalContribution": "Développement complet de l'application : backend FastAPI en Python avec base SQLite, frontend React en TypeScript avec Vite, intégration et personnalisation de l'éditeur collaboratif TipTap, et mise en place d'un index de recherche performant via SQLite FTS5.",
-        "duration": "2 semaines (~40 heures de développement).",
-        "startDate": "Juin 2026",
+        "duration": "15 jours de travail (environ 40 heures de développement).",
+        "startDate": "1er juin 2026",
+        "endDate": "16 juin 2026",
         "features": {
           "0": "Éditeur WYSIWYG type Notion complet avec intégration d'images et vidéos YouTube",
           "1": "Recherche plein-texte ultra-rapide FTS5 insensible à la casse et aux accents",
@@ -537,11 +561,7 @@
         "pipeline_stages": "Étapes de pipeline",
         "model_accuracy": "Précision du modèle",
         "client_satisfaction": "Satisfaction client",
-        "manual_deploys": "Déploiements manuels",
-        "query_sequences": "Séquences en requête",
-        "unique_targets": "Cibles distinctes",
-        "snakemake_rules": "Règles Snakemake",
-        "target_databases": "Bases cibles"
+        "manual_deploys": "Déploiements manuels"
       }
     }
   },
