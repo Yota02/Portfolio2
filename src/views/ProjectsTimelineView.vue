@@ -15,10 +15,16 @@ const sortOrder = ref<'desc' | 'asc'>('desc')
 const hoveredProjectId = ref<string | null>(null)
 
 // All categories list
-const categories: ProjectCategory[] = ["Dev Web", "IA", "Logiciel", "Jeux Vidéo"]
+const categories: ProjectCategory[] = ["Bioinformatique", "Logiciel", "IA", "Dev Web", "Jeux Vidéo"]
 
 // Category visual configuration mapping
 const categoryStyleMap: Record<ProjectCategory, { class: string; icon: string; color: string; rgb: string }> = {
+  "Bioinformatique": {
+    class: "cat-bioinfo",
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c0 6 10 6 10 12"/><path d="M17 3c0 6-10 6-10 12"/><path d="M7 15c0 3 1 5 1 6"/><path d="M17 15c0 3-1 5-1 6"/><path d="M8.5 6.5h7M8.5 17.5h7"/></svg>`,
+    color: "#06b6d4",
+    rgb: "6, 182, 212"
+  },
   "Dev Web": {
     class: "cat-web",
     icon: `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>`,

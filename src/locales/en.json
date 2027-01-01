@@ -103,6 +103,7 @@
       "unspecified": "Unspecified"
     },
     "categories": {
+      "bioinfo": "Bioinformatics",
       "web": "Web Dev",
       "ia": "AI",
       "games": "Video Games",
@@ -184,6 +185,7 @@
         "description": "Web application for a business simulation video game.",
         "longDescription": "Web application for a video game that allows users to compete in a business simulation. Players manage resources, make strategic decisions, and compete to dominate the virtual market.",
         "startDate": "September 2025",
+        "endDate": "January 2026",
         "features": {
           "0": "Interactive game mechanics",
           "1": "Progressive level system",
@@ -266,19 +268,6 @@
         "context": "Personal 'showcase' project aiming to demonstrate my ability to design complex modular systems and integrate generative AI technologies (LLM/RAG).",
         "duration": "Flagship project under development (~200 hours invested).",
         "personalContribution": "Lead designer. I developed a dynamic plugin loading system in Python and implemented a vector database (ChromaDB) to give the AI a 'long-term memory' of my local documents."
-      },
-      "project-8": {
-        "description": "Language learning application through gamification.",
-        "longDescription": "Web application to learn 10 words per day via quizzes and review sheets.",
-        "startDate": "September 2025",
-        "features": {
-          "0": "Gamified daily learning",
-          "1": "Intelligent reminder system",
-          "2": "Support for 10 languages"
-        },
-        "context": "Personal project born from my own difficulty in staying consistent in language learning (Mandarin, Japanese). I wanted to create a tool that fits perfectly into a daily routine without being time-consuming.",
-        "duration": "Project started in September 2025, about 80 hours of active development.",
-        "personalContribution": "Sole full-stack developer. I used Symfony for user and content management, and integrated Firebase to ensure instant synchronization of progress across different devices. I also designed the word selection algorithm based on the user's past mistakes."
       },
       "project-10": {
         "description": "Community site for rating video games, anime, and manga.",
@@ -421,6 +410,29 @@
           "3": "Android mobile app packaged using Capacitor"
         }
       },
+      "project-seqatlas": {
+        "description": "Bioinformatics pipeline (Snakemake + MMseqs2) that contextualizes FASTA sequences using host, environment and geographical metadata from similar sequences in the VIRE and MetaVR databases. Deployed to production and run on a cluster against the full VIRE database.",
+        "longDescription": "This pipeline turns a simple FASTA file into a set of contextualized observations. The Snakemake workflow predicts ORFs (Prodigal-gv), searches for equivalents with MMseqs2 in the specialized metagenomic databases VIRE and MetaVR, then resolves links to the source biological samples and harmonizes their metadata (host, matrix, biome via the ENVO and SPIRE ontologies, geographical coordinates, viral taxonomy). Results are explored in an interactive Streamlit interface: geographical map of reference sites, distribution by host and environment, viral taxonomy, alignment and coverage statistics, with filters and exports. The project was deployed to production and the pipeline was run on a compute cluster against the complete VIRE database.",
+        "context": "Supervised project of the Master's in Bioinformatics (Université Claude Bernard Lyon 1), backed by the Virome Atlas project and the PRABI-AMSB platform. It addresses a challenge of environmental metagenomics: exploiting 'biological dark matter' (orphan sequences from the specialized VIRE/MetaVR databases) by linking each sequence of interest to its biological, environmental and geographical context.",
+        "personalContribution": "Main contributor to the Streamlit application (Home, Databases, Run and Results pages: FASTA upload and validation, MMseqs2 parameterization with live command preview, Snakemake run monitoring, geographical map and Plotly visualizations by host, environment and taxonomy) and its supporting services (run management, result loading and filtering, VIRE/MetaVR database catalog). Contribution to the Snakemake annotation and coverage workflow, cluster deployment and documentation. Pytest test suite covering services and components.",
+        "duration": "September 2026 – December 2026 (supervised project, ~3 months, team of 4 students)",
+        "startDate": "September 2026",
+        "endDate": "December 2026",
+        "features": {
+          "0": "Reproducible Snakemake workflow: Prodigal-gv (ORF prediction) → MMseqs2 search → metadata annotation → run summary",
+          "1": "VIRE and MetaVR target databases detected automatically, MMseqs2 parameters adjustable from the interface (E-value, sensitivity, coverage, threads)",
+          "2": "Interactive results exploration: reference site map, viral taxonomy, hosts, ENVO/SPIRE environments, coverage and alignment statistics",
+          "3": "Deployed to production and run on a cluster against the full VIRE database; MMseqs2 database upload and verification from the interface"
+        },
+        "pipeline": {
+          "0": { "title": "FASTA input", "description": "Upload and validation of the sequence file (nucleotides or proteins)." },
+          "1": { "title": "Snakemake", "description": "Reproducible workflow orchestration: 7 rules, isolated Conda environments." },
+          "2": { "title": "Prodigal-gv", "description": "ORF prediction on the query (proteins, nucleotides and GFF)." },
+          "3": { "title": "MMseqs2 × VIRE / MetaVR", "description": "Search for similar sequences in the VIRE and MetaVR metagenomic databases." },
+          "4": { "title": "Annotation", "description": "Resolution of links to samples and harmonization of metadata: host, environment (ENVO/SPIRE), geography, taxonomy." },
+          "5": { "title": "Exploration", "description": "Streamlit interface: geographical map, viral taxonomy, hosts, environments and exports." }
+        }
+      },
       "codon": {
         "description": "Personal and private web application for biology note-taking.",
         "longDescription": "Codon is a self-hosted web application designed to collect, organize, and easily retrieve biology notes (lessons, diagrams, images, YouTube videos). It features a Notion-like rich text editor (WYSIWYG with TipTap), a case- and accent-insensitive FTS5 full-text search, and a file storage system for uploaded images and diagrams.",
@@ -439,9 +451,9 @@
         "longDescription": "Initial project focused on translating PDF novels into French with a simple workflow. This v1 laid the functional foundation that evolved into Yomu (v2).",
         "context": "Personal project born from the need to read untranslated light novels.",
         "personalContribution": "Full design and implementation: Tkinter UI, PDF processing, and translated file generation.",
-        "duration": "Since April 2025.",
+        "duration": "April 2025 – May 2026 (replaced by Yomu v2).",
         "startDate": "April 2025",
-        "endDate": "",
+        "endDate": "May 2026",
         "features": {
           "0": "Simple UI with drag-and-drop PDF and target language selection",
           "1": "Generate a translated PDF while preserving the layout"
@@ -460,6 +472,10 @@
           "2": "Multilingual management (French/English)"
         }
       }
+    },
+    "pipeline": {
+      "title": "Pipeline at a glance",
+      "subtitle": "Graphical summary of the workflow: what happens at each step, from raw sequence to biological context."
     },
     "metrics": {
       "title": "Key Metrics",
@@ -529,7 +545,11 @@
         "pipeline_stages": "Pipeline stages",
         "model_accuracy": "Model accuracy",
         "client_satisfaction": "Client satisfaction",
-        "manual_deploys": "Manual deploys"
+        "manual_deploys": "Manual deploys",
+        "query_sequences": "Query sequences",
+        "unique_targets": "Distinct targets",
+        "snakemake_rules": "Snakemake rules",
+        "target_databases": "Target databases"
       }
     },
     "context": "Context",
@@ -764,7 +784,7 @@
     "info_title": "Contact Information"
   },
   "footer": {
-    "rights": "© 2026 My Portfolio. All rights reserved."
+    "rights": "© {year} My Portfolio. All rights reserved."
   },
   "resume": {
     "generator_title": "PDF Portfolio Generator",

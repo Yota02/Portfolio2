@@ -18,6 +18,8 @@ const { observe, disconnectAll } = useSafeIntersectionObserver();
 
 const hideHeaderFooter = computed(() => route.path === '/resume' || route.path.startsWith('/admin'));
 
+const currentYear = new Date().getFullYear();
+
 function toggleMenu() {
   isOpen.value = !isOpen.value;
 }
@@ -129,7 +131,7 @@ onMounted(() => {
     </main>
 
     <footer class="footer" v-if="!hideHeaderFooter">
-      <p>{{ t('footer.rights') }}</p>
+      <p>{{ t('footer.rights', { year: currentYear }) }}</p>
     </footer>
   </div>
 </template>

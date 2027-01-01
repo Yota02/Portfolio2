@@ -106,6 +106,7 @@
       "unspecified": "Non spécifiée"
     },
     "categories": {
+      "bioinfo": "Bioinformatique",
       "web": "Dev Web",
       "ia": "IA",
       "games": "Jeux Vidéo",
@@ -190,6 +191,7 @@
         "personalContribution": "J'ai pris en charge la modélisation de la base de données et l'implémentation de la logique métier sous Symfony. J'ai développé les algorithmes de calcul automatique des bilans financiers et des comptes de résultat, garantissant la cohérence des données économiques du jeu.",
         "duration": "Un semestre universitaire (~2000 heures de travail de groupe, 500 heures personnelles).",
         "startDate": "Septembre 2025",
+        "endDate": "Janvier 2026",
         "features": {
           "0": "Gestion de ressources et de budget en temps réel",
           "1": "Système de progression avec déblocage de nouvelles technologies",
@@ -268,19 +270,6 @@
               "1": "Génération automatique"
             }
           }
-        }
-      },
-      "project-8": {
-        "description": "Application d'apprentissage des langues par la gamification.",
-        "longDescription": "World of Chan est une application web conçue pour faciliter l'apprentissage quotidien du vocabulaire étranger. En se basant sur le principe de la répétition espacée, l'application propose des sessions courtes de 10 mots par jour, complétées par des quiz interactifs et un système de badges pour motiver l'utilisateur.",
-        "context": "Projet personnel né de ma propre difficulté à rester constant dans l'apprentissage des langues (Mandarin, Japonais). J'ai voulu créer un outil qui s'intègre parfaitement dans une routine quotidienne sans être chronophage.",
-        "personalContribution": "Développeur full-stack unique. J'ai utilisé Symfony pour la gestion des utilisateurs et du contenu, et intégré Firebase pour assurer une synchronisation instantanée de la progression entre différents appareils. J'ai également conçu l'algorithme de sélection des mots basé sur les erreurs passées de l'utilisateur.",
-        "duration": "Projet démarré en Septembre 2025, environ 80 heures de développement actif.",
-        "startDate": "Septembre 2025",
-        "features": {
-          "0": "Apprentissage quotidien gamifié avec système de 'strikes'",
-          "1": "Algorithme de répétition espacée pour une mémorisation optimale",
-          "2": "Support multilingue étendu (10 langues dont les langues asiatiques)"
         }
       },
       "project-10": {
@@ -368,9 +357,9 @@
         "longDescription": "Projet initial visant à traduire des romans PDF vers le français via une interface simple et efficace. Cette v1 a posé les bases fonctionnelles qui ont evolue vers Yomu (v2).",
         "context": "Projet personnel ne d'un besoin de lecture de light novels non traduits.",
         "personalContribution": "Conception et developpement complets : interface Tkinter, traitement des PDFs et generation du fichier traduit.",
-        "duration": "Depuis avril 2025.",
+        "duration": "Avril 2025 – Mai 2026 (remplacé par Yomu v2).",
         "startDate": "Avril 2025",
-        "endDate": "",
+        "endDate": "Mai 2026",
         "features": {
           "0": "Interface simple avec glisser-deposer du PDF et choix de la langue",
           "1": "Generation d'un PDF traduit en conservant la mise en page"
@@ -439,6 +428,29 @@
           "3": "Application mobile Android packagée avec Capacitor"
         }
       },
+      "project-seqatlas": {
+        "description": "Pipeline bioinformatique (Snakemake + MMseqs2) qui contextualise les séquences FASTA grâce aux métadonnées d'hôte, d'environnement et géographiques des séquences similaires dans les bases VIRE et MetaVR. Mis en production et lancé sur un cluster sur l'intégralité de la base VIRE.",
+        "longDescription": "Ce pipeline transforme un simple fichier FASTA en un jeu d'observations contextualisées. Le workflow Snakemake prédit les ORF (Prodigal-gv), recherche les équivalents par MMseqs2 dans les bases métagénomiques spécialisées VIRE et MetaVR, puis résout les liens vers les échantillons biologiques sources et harmonise leurs métadonnées (hôte, matrice, biome via les ontologies ENVO et SPIRE, coordonnées géographiques, taxonomie virale). Les résultats sont explorés dans une interface Streamlit interactive : carte géographique des sites de référence, distribution par hôte et par environnement, taxonomie virale, statistiques d'alignement et de couverture, avec filtres et exports. Le projet a été mis en production et le pipeline a été lancé sur un cluster de calcul contre la base VIRE complète.",
+        "context": "Projet tutoré du Master 1 Bioinformatique (Université Claude Bernard Lyon 1), adossé au projet Virome Atlas et à la plateforme PRABI-AMSB. Il répond à un enjeu de la métagénomique environnementale : exploiter la « matière noire biologique » (séquences orphelines issues des bases spécialisées VIRE/MetaVR) en reliant chaque séquence d'intérêt à son contexte biologique, environnemental et géographique.",
+        "personalContribution": "Contributeur principal de l'application Streamlit (pages Home, Databases, Run et Results : dépôt et validation du FASTA, paramétrage MMseqs2 avec aperçu de la commande en direct, suivi du run Snakemake, carte géographique et visualisations Plotly par hôte, environnement et taxonomie) et des services associés (gestion des runs, chargement et filtrage des résultats, catalogue des bases VIRE/MetaVR). Participation au workflow Snakemake d'annotation et de couverture, au déploiement sur cluster et à la documentation. Suite de tests pytest couvrant services et composants.",
+        "duration": "Septembre 2026 – Décembre 2026 (projet tutoré, ~3 mois, équipe de 4 étudiants)",
+        "startDate": "Septembre 2026",
+        "endDate": "Décembre 2026",
+        "features": {
+          "0": "Workflow Snakemake reproductible : Prodigal-gv (prédiction d'ORF) → recherche MMseqs2 → annotation des métadonnées → résumé du run",
+          "1": "Bases cibles VIRE et MetaVR détectées automatiquement, paramètres MMseqs2 réglables depuis l'interface (E-value, sensibilité, couverture, threads)",
+          "2": "Exploration interactive des résultats : carte des sites de référence, taxonomie virale, hôtes, environnements ENVO/SPIRE, couverture et statistiques d'alignement",
+          "3": "Mis en production et lancé sur un cluster sur l'intégralité de la base VIRE ; ajout et vérification de bases MMseqs2 depuis l'interface"
+        },
+        "pipeline": {
+          "0": { "title": "FASTA en entrée", "description": "Dépôt et validation du fichier de séquences (nucléotides ou protéines)." },
+          "1": { "title": "Snakemake", "description": "Orchestration reproductible du workflow : 7 règles, environnements Conda isolés." },
+          "2": { "title": "Prodigal-gv", "description": "Prédiction des ORF de la requête (protéines, nucléotides et GFF)." },
+          "3": { "title": "MMseqs2 × VIRE / MetaVR", "description": "Recherche des séquences similaires dans les bases métagénomiques VIRE et MetaVR." },
+          "4": { "title": "Annotation", "description": "Résolution des liens vers les échantillons et harmonisation des métadonnées : hôte, environnement (ENVO/SPIRE), géographie, taxonomie." },
+          "5": { "title": "Exploration", "description": "Interface Streamlit : carte géographique, taxonomie virale, hôtes, environnements et exports." }
+        }
+      },
       "codon": {
         "description": "Application web personnelle et privée de prise de notes en biologie.",
         "longDescription": "Codon est une application web auto-hébergée conçue pour collecter, organiser et retrouver facilement des notes de biologie (cours, schémas, images, vidéos YouTube). Elle dispose d'un éditeur de texte riche de type Notion (WYSIWYG avec TipTap), d'une recherche plein-texte FTS5 insensible aux accents et à la casse, et d'un système de fichiers pour les images et schémas uploadés.",
@@ -452,6 +464,10 @@
           "2": "Authentification sécurisée mono-utilisateur par cookie de session signé httponly"
         }
       }
+    },
+    "pipeline": {
+      "title": "Pipeline en un coup d'œil",
+      "subtitle": "Résumé graphique du workflow : ce qui se passe à chaque étape, de la séquence brute au contexte biologique."
     },
     "metrics": {
       "title": "Chiffres clés",
@@ -521,7 +537,11 @@
         "pipeline_stages": "Étapes de pipeline",
         "model_accuracy": "Précision du modèle",
         "client_satisfaction": "Satisfaction client",
-        "manual_deploys": "Déploiements manuels"
+        "manual_deploys": "Déploiements manuels",
+        "query_sequences": "Séquences en requête",
+        "unique_targets": "Cibles distinctes",
+        "snakemake_rules": "Règles Snakemake",
+        "target_databases": "Bases cibles"
       }
     }
   },
@@ -753,7 +773,7 @@
     "info_title": "Informations de contact"
   },
   "footer": {
-    "rights": "© 2026 Mon Portfolio. Tous droits réservés."
+    "rights": "© {year} Mon Portfolio. Tous droits réservés."
   },
   "resume": {
     "generator_title": "Générateur de Portfolio PDF",

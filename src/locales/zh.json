@@ -87,6 +87,7 @@
       "unspecified": "未指定"
     },
     "categories": {
+      "bioinfo": "生物信息学",
       "web": "Web 开发",
       "ia": "人工智能",
       "games": "视频游戏",
@@ -241,19 +242,6 @@
         "context": "旨在展示我设计复杂模块化系统并集成生成式 AI 技术（LLM/RAG）能力的个人「展示」项目。",
         "duration": "正在开发中的旗舰项目（已投入约 200 小时）。",
         "personalContribution": "首席设计者。我用 Python 开发了插件动态加载系统，并实现了向量数据库（ChromaDB），让 AI 对我的本地文档拥有「长期记忆」。"
-      },
-      "project-8": {
-        "description": "通过游戏化进行语言学习的应用程序。",
-        "longDescription": "该 Web 应用程序通过测验和复习卡每天学习 10 个单词。",
-        "startDate": "2025年9月",
-        "features": {
-          "0": "游戏化每日学习",
-          "1": "智能提醒系统",
-          "2": "支持 10 种语言"
-        },
-        "context": "源于我自己在语言学习（普通话、日语）中难以保持坚持的个人项目。我希望创建一个能完美融入日常生活、又不占用太多时间的工具。",
-        "duration": "项目于 2025 年 9 月启动，约 80 小时的积极开发。",
-        "personalContribution": "独立全栈开发者。我使用 Symfony 进行用户和内容管理，并集成 Firebase 以确保在不同设备之间即时同步进度。我还设计了基于用户过往错误的选词算法。"
       },
       "project-10": {
         "description": "用于对视频游戏、动漫和漫画进行评分的社区网站。",
@@ -733,7 +721,7 @@
     "info_title": "联系信息"
   },
   "footer": {
-    "rights": "© 2026 我的作品集。保留所有权利。"
+    "rights": "© {year} 我的作品集。保留所有权利。"
   },
   "resume": {
     "generator_title": "PDF 作品集生成器",

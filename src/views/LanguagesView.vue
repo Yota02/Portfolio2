@@ -149,10 +149,6 @@ const getYearText = (year?: string) => {
       <div class="blob blob-2"></div>
     </div>
 
-    <RouterLink to="/project/project-8" class="worldofchan-button" title="Voir le projet WorldOfChan">
-      <img :src="`${baseUrl}projet/WorldOfChan/logo.webp`" alt="WorldOfChan" class="worldofchan-icon" />
-    </RouterLink>
-
     <div class="container">
       <header class="header">
         <div class="subtitle-caps">{{ t('languages.subtitle_caps') }}</div>
@@ -513,27 +509,11 @@ const getYearText = (year?: string) => {
   animation-delay: var(--animation-delay, 0s);
 }
 
-/* Bouton WorldOfChan */
-.worldofchan-button {
-  position: absolute; top: 2rem; right: 2rem;
-  display: inline-block; width: 56px; height: 56px;
-  border-radius: 50%; background: rgba(255, 255, 255, 0.9);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  z-index: 10; padding: 2px; border: 2px solid white;
-}
-.worldofchan-button:hover {
-  transform: scale(1.1) rotate(5deg);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
-}
-.worldofchan-icon { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
-
 /* Responsive */
 @media (max-width: 600px) {
   .timeline { padding-left: 2rem; }
   .section-marker { left: -2.2rem; width: 28px; height: 28px; }
   .timeline-line { left: 10px; }
   .page-title { font-size: 2rem; }
-  .worldofchan-button { top: 1rem; right: 1rem; width: 45px; height: 45px; }
 }
 </style>

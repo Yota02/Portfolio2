@@ -95,11 +95,11 @@ const mouseY = ref(0)
 const isMobile = ref(false)
 
 const floatingCards = [
-  { projectId: 'project-7', title: t('home.view_project'), image: `${baseUrl}projet/Victoria/logo.webp` },
-  { projectId: 'project-4', title: t('home.view_project'), image: `${baseUrl}projet/starGuardian/logo.webp` },
-  { projectId: 'project-8', title: t('home.view_project'), image: `${baseUrl}projet/WorldOfChan/logo.webp` },
-  { projectId: 'project-1', title: t('home.view_project'), image: `${baseUrl}projet/CodeTonFutur/logo.webp` },
-  { projectId: 'project-3', title: t('home.view_project'), image: `${baseUrl}projet/CapitalWars/logo.webp` }
+  { projectId: 'project-seqatlas', title: 'Seq@tlas', image: `${baseUrl}projet/SeqAtlas/logo.webp` },
+  { projectId: 'project-codon', title: 'Codon', image: `${baseUrl}projet/Codon/logo.png` },
+  { projectId: 'project-4', title: 'Star Guardian', image: `${baseUrl}projet/starGuardian/logo.webp` },
+  { projectId: 'project-installer-linux', title: 'ShellPack', image: `${baseUrl}projet/installer_linux/ShellPack.png` },
+  { projectId: 'project-gecolab', title: 'Gecolab', image: `${baseUrl}projet/Gecolab/main.jpeg` }
 ]
 
 const handleParallax = (e: MouseEvent) => {

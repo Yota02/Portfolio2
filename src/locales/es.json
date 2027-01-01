@@ -87,6 +87,7 @@
       "unspecified": "No especificada"
     },
     "categories": {
+      "bioinfo": "Bioinformática",
       "web": "Dev Web",
       "ia": "IA",
       "games": "Videojuegos",
@@ -241,19 +242,6 @@
         "context": "Proyecto personal 'escaparate' destinado a demostrar mi capacidad para diseñar sistemas modulares complejos e integrar tecnologías de IA generativa (LLM/RAG).",
         "duration": "Proyecto estrella en desarrollo (~200 horas invertidas).",
         "personalContribution": "Diseñador principal. Desarrollé un sistema de carga dinámica de plugins en Python e implementé una base de datos vectorial (ChromaDB) para dar a la IA una 'memoria a largo plazo' de mis documentos locales."
-      },
-      "project-8": {
-        "description": "Aplicación de aprendizaje de idiomas mediante gamificación.",
-        "longDescription": "Aplicación web para aprender 10 palabras al día mediante cuestionarios y fichas de repaso.",
-        "startDate": "Septiembre 2025",
-        "features": {
-          "0": "Aprendizaje diario gamificado",
-          "1": "Sistema de recordatorio inteligente",
-          "2": "Soporte para 10 idiomas"
-        },
-        "context": "Proyecto personal nacido de mi propia dificultad para mantener la constancia en el aprendizaje de idiomas (mandarín, japonés). Quería crear una herramienta que se integrara perfectamente en una rutina diaria sin consumir mucho tiempo.",
-        "duration": "Proyecto iniciado en septiembre de 2025, unas 80 horas de desarrollo activo.",
-        "personalContribution": "Desarrollador full-stack único. Utilicé Symfony para la gestión de usuarios y contenidos, e integré Firebase para asegurar una sincronización instantánea del progreso entre distintos dispositivos. También diseñé el algoritmo de selección de palabras basado en los errores anteriores del usuario."
       },
       "project-10": {
         "description": "Sitio comunitario para puntuar videojuegos, anime y manga.",
@@ -733,7 +721,7 @@
     "info_title": "Información de contacto"
   },
   "footer": {
-    "rights": "© 2026 Mi Portafolio. Todos los derechos reservados."
+    "rights": "© {year} Mi Portafolio. Todos los derechos reservados."
   },
   "resume": {
     "generator_title": "Generador de Portafolio PDF",

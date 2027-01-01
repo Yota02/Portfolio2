@@ -87,6 +87,7 @@
       "unspecified": "Non specificata"
     },
     "categories": {
+      "bioinfo": "Bioinformatica",
       "web": "Sviluppo Web",
       "ia": "IA",
       "games": "Videogiochi",
@@ -241,19 +242,6 @@
         "context": "Progetto personale 'vetrina' volto a dimostrare la mia capacità di progettare sistemi modulari complessi e di integrare tecnologie di IA generativa (LLM/RAG).",
         "duration": "Progetto di punta in fase di sviluppo (~200 ore investite).",
         "personalContribution": "Progettista principale. Ho messo a punto un sistema di caricamento dinamico dei plugin in Python e implementato un database vettoriale (ChromaDB) per dare all'IA una 'memoria a lungo termine' dei miei documenti locali."
-      },
-      "project-8": {
-        "description": "Applicazione per l'apprendimento delle lingue tramite gamification.",
-        "longDescription": "Applicazione web per imparare 10 parole al giorno tramite quiz e schede di revisione.",
-        "startDate": "Settembre 2025",
-        "features": {
-          "0": "Apprendimento quotidiano gamificato",
-          "1": "Sistema di promemoria intelligente",
-          "2": "Supporto per 10 lingue"
-        },
-        "context": "Progetto personale nato dalla mia difficoltà a mantenere la costanza nell'apprendimento delle lingue (mandarino, giapponese). Volevo creare uno strumento che si integrasse perfettamente in una routine quotidiana senza richiedere troppo tempo.",
-        "duration": "Progetto avviato a settembre 2025, circa 80 ore di sviluppo attivo.",
-        "personalContribution": "Unico sviluppatore full-stack. Ho utilizzato Symfony per la gestione degli utenti e dei contenuti e integrato Firebase per garantire una sincronizzazione istantanea dei progressi tra dispositivi diversi. Ho inoltre progettato l'algoritmo di selezione delle parole basato sugli errori precedenti dell'utente."
       },
       "project-10": {
         "description": "Sito comunitario per votare videogiochi, anime e manga.",
@@ -733,7 +721,7 @@
     "info_title": "Informazioni di contatto"
   },
   "footer": {
-    "rights": "© 2026 Il mio Portfolio. Tutti i diritti riservati."
+    "rights": "© {year} Il mio Portfolio. Tutti i diritti riservati."
   },
   "resume": {
     "generator_title": "Generatore di Portfolio PDF",

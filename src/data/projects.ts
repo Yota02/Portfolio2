@@ -1,4 +1,4 @@
-export type ProjectCategory = "IA" | "Dev Web" | "Logiciel" | "Jeux Vidéo";
+export type ProjectCategory = "Bioinformatique" | "IA" | "Dev Web" | "Logiciel" | "Jeux Vidéo";
 export type ProjectPurpose = "Éducation" | "Personnel" | "Professionnel";
 
 export interface SubProject {
@@ -13,6 +13,13 @@ export interface ProjectMetric {
   value: number;
   suffix?: string;
   labelKey: string;
+}
+
+export interface PipelineStep {
+  logo?: string; // Clé techIconMap (logo dans public/icone/)
+  lucide?: string; // Nom d'icône lucide-vue-next (voir BioPipeline.vue)
+  title: string; // Clé i18n
+  description: string; // Clé i18n
 }
 
 export interface Project {
@@ -44,6 +51,7 @@ export interface Project {
   newTech: string[];
   subProjects?: SubProject[];
   metrics?: ProjectMetric[];
+  pipeline?: PipelineStep[];
 }
 
 export const techIconMap: Record<string, string> = {
@@ -104,12 +112,78 @@ export const techIconMap: Record<string, string> = {
   "Capacitor": "capacitor.svg",
   "Express": "express.svg",
   "Node.js": "nodejs.svg",
-  "Bash": "bash.svg"
+  "Bash": "bash.svg",
+  "Snakemake": "snakemake.png",
+  "MMseqs2": "mmseqs2_logo.png",
+  "Streamlit": "streamlit.svg",
+  "GeoPandas": "geopandas.svg",
+  "Plotly": "plotly.svg"
 };
 
-export const categoryOrder: ProjectCategory[] = ["Dev Web", "IA", "Jeux Vidéo", "Logiciel"];
+export const categoryOrder: ProjectCategory[] = ["Bioinformatique", "Logiciel", "IA", "Dev Web", "Jeux Vidéo"];
 
 export const projects: Project[] = [
+  {
+  id: "project-seqatlas",
+  name: "Seq@tlas",
+  description: "projects.items.project-seqatlas.description",
+  longDescription: "projects.items.project-seqatlas.longDescription",
+  context: "projects.items.project-seqatlas.context",
+  personalContribution: "projects.items.project-seqatlas.personalContribution",
+  duration: "projects.items.project-seqatlas.duration",
+  tags: [
+    "Python",
+    "Snakemake",
+    "MMseqs2",
+    "Streamlit",
+    "Pandas",
+    "GeoPandas",
+    "Plotly"
+  ],
+  images: [
+    "results.webp",
+    "home.webp",
+    "architecture.webp",
+    "databases_verification.webp",
+    "databases_save.webp"
+  ],
+  logo: "logo.webp",
+  category: "Bioinformatique",
+  purpose: "Éducation",
+  features: [
+    "projects.items.project-seqatlas.features.0",
+    "projects.items.project-seqatlas.features.1",
+    "projects.items.project-seqatlas.features.2",
+    "projects.items.project-seqatlas.features.3"
+  ],
+  links: {
+    demo: "",
+    github: "https://github.com/Yota02/SeqAtlas"
+  },
+  folder: "SeqAtlas",
+  startDate: "projects.items.project-seqatlas.startDate",
+  endDate: "projects.items.project-seqatlas.endDate",
+  isOngoing: false,
+  newTech: [
+    "Snakemake",
+    "MMseqs2",
+    "Streamlit"
+  ],
+  metrics: [
+    { value: 33, labelKey: "projects.metrics.labels.query_sequences" },
+    { value: 26, labelKey: "projects.metrics.labels.unique_targets" },
+    { value: 7, labelKey: "projects.metrics.labels.snakemake_rules" },
+    { value: 2, labelKey: "projects.metrics.labels.target_databases" }
+  ],
+  pipeline: [
+    { lucide: "FileText", title: "projects.items.project-seqatlas.pipeline.0.title", description: "projects.items.project-seqatlas.pipeline.0.description" },
+    { logo: "Snakemake", title: "projects.items.project-seqatlas.pipeline.1.title", description: "projects.items.project-seqatlas.pipeline.1.description" },
+    { lucide: "Dna", title: "projects.items.project-seqatlas.pipeline.2.title", description: "projects.items.project-seqatlas.pipeline.2.description" },
+    { logo: "MMseqs2", title: "projects.items.project-seqatlas.pipeline.3.title", description: "projects.items.project-seqatlas.pipeline.3.description" },
+    { logo: "Pandas", title: "projects.items.project-seqatlas.pipeline.4.title", description: "projects.items.project-seqatlas.pipeline.4.description" },
+    { logo: "Streamlit", title: "projects.items.project-seqatlas.pipeline.5.title", description: "projects.items.project-seqatlas.pipeline.5.description" }
+  ]
+},
   {
   id: "project-1",
   name: "CodeTonFutur",
@@ -266,7 +340,8 @@ export const projects: Project[] = [
   },
   folder: "CapitalWars",
   startDate: "projects.items.project-3.startDate",
-  isOngoing: true,
+  endDate: "projects.items.project-3.endDate",
+  isOngoing: false,
   newTech: [
     "Symfony",
     "Twig"
@@ -453,50 +528,6 @@ export const projects: Project[] = [
         "projects.items.project-7.subProjects.1.features.1"
       ]
     }
-  ]
-},
-  {
-  id: "project-8",
-  name: "World of chan",
-  description: "projects.items.project-8.description",
-  longDescription: "projects.items.project-8.longDescription",
-  context: "projects.items.project-8.context",
-  personalContribution: "projects.items.project-8.personalContribution",
-  duration: "projects.items.project-8.duration",
-  tags: [
-    "Symfony",
-    "Twig",
-    "Firebase",
-    "MySQL",
-    "CSS3",
-    "HTML5",
-    "JavaScript"
-  ],
-  images: [
-    "live_capture.jpeg",
-    "main.webp",
-    "shiru.webp",
-    "main_langue.webp",
-    "shiruchan-liste.webp",
-    "shiruchan-quiz.webp"
-  ],
-  logo: "logo.webp",
-  category: "Dev Web",
-  purpose: "Personnel",
-  features: [
-    "projects.items.project-8.features.0",
-    "projects.items.project-8.features.1",
-    "projects.items.project-8.features.2"
-  ],
-  links: {
-    demo: "https://yota02.github.io/WorldOfChan/",
-    github: "#"
-  },
-  folder: "WorldOfChan",
-  startDate: "projects.items.project-8.startDate",
-  isOngoing: true,
-  newTech: [
-    "Firebase"
   ]
 },
   {
@@ -717,9 +748,9 @@ export const projects: Project[] = [
     github: "https://github.com/Yota02/Projekt--bersetzung"
   },
   folder: "ProjektBersetzung",
-  isOngoing: true,
+  isOngoing: false,
   startDate: "projects.items.projekt-bersetzung.startDate",
-  endDate: "",
+  endDate: "projects.items.projekt-bersetzung.endDate",
   newTech: []
 },
   {
@@ -849,7 +880,7 @@ export const projects: Project[] = [
 ];
 
 export const categoryMap: Record<ProjectCategory, string> = {
-  "Dev Web": "web", "IA": "ia", "Jeux Vidéo": "games", "Logiciel": "software"
+  "Bioinformatique": "bioinfo", "Dev Web": "web", "IA": "ia", "Jeux Vidéo": "games", "Logiciel": "software"
 };
 
 export const purposeMap: Record<ProjectPurpose, string> = {

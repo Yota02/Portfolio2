@@ -4,4 +4,4 @@
 export const SITE_URL = 'https://yota02.github.io/Portfolio2'
 
 // Image de partage par défaut, utilisée quand une page n'en fournit pas.
-export const DEFAULT_OG_IMAGE = `${SITE_URL}/projet/Victoria/logo.webp`
+export const DEFAULT_OG_IMAGE = `${SITE_URL}/projet/SeqAtlas/logo.webp`

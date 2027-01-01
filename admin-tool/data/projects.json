@@ -155,11 +155,12 @@
     },
     "folder": "CapitalWars",
     "startDate": "projects.items.project-3.startDate",
-    "isOngoing": true,
+    "isOngoing": false,
     "newTech": [
       "Symfony",
       "Twig"
-    ]
+    ],
+    "endDate": "projects.items.project-3.endDate"
   },
   {
     "id": "project-4",
@@ -342,50 +343,6 @@
           "projects.items.project-7.subProjects.1.features.1"
         ]
       }
-    ]
-  },
-  {
-    "id": "project-8",
-    "name": "World of chan",
-    "description": "projects.items.project-8.description",
-    "longDescription": "projects.items.project-8.longDescription",
-    "context": "projects.items.project-8.context",
-    "personalContribution": "projects.items.project-8.personalContribution",
-    "duration": "projects.items.project-8.duration",
-    "tags": [
-      "Symfony",
-      "Twig",
-      "Firebase",
-      "MySQL",
-      "CSS3",
-      "HTML5",
-      "JavaScript"
-    ],
-    "images": [
-      "live_capture.jpeg",
-      "main.webp",
-      "shiru.webp",
-      "main_langue.webp",
-      "shiruchan-liste.webp",
-      "shiruchan-quiz.webp"
-    ],
-    "logo": "logo.webp",
-    "category": "Dev Web",
-    "purpose": "Personnel",
-    "features": [
-      "projects.items.project-8.features.0",
-      "projects.items.project-8.features.1",
-      "projects.items.project-8.features.2"
-    ],
-    "links": {
-      "demo": "https://yota02.github.io/WorldOfChan/",
-      "github": "#"
-    },
-    "folder": "WorldOfChan",
-    "startDate": "projects.items.project-8.startDate",
-    "isOngoing": true,
-    "newTech": [
-      "Firebase"
     ]
   },
   {
@@ -606,9 +563,9 @@
       "github": "https://github.com/Yota02/Projekt--bersetzung"
     },
     "folder": "ProjektBersetzung",
-    "isOngoing": true,
+    "isOngoing": false,
     "startDate": "projects.items.projekt-bersetzung.startDate",
-    "endDate": "",
+    "endDate": "projects.items.projekt-bersetzung.endDate",
     "newTech": []
   },
   {

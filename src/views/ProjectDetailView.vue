@@ -8,6 +8,7 @@ import { SITE_URL } from '@/utils/seo'
 import TechBadge from '@/components/TechBadge.vue'
 import ImageCarousel from '@/components/ImageCarousel.vue'
 import ProjectEvolution from '@/components/ProjectEvolution.vue'
+import BioPipeline from '@/components/BioPipeline.vue'
 import { getLocalizedDuration } from '@/utils/dateUtils'
 
 const { t, locale } = useI18n()
@@ -49,7 +50,8 @@ const project = computed(() => {
     logo: '',
     version: undefined,
     groupId: undefined,
-    metrics: [] as ProjectMetric[]
+    metrics: [] as ProjectMetric[],
+    pipeline: undefined
   }
 })
 
@@ -397,6 +399,8 @@ onUnmounted(() => {
           </div>
         </aside>
       </div>
+
+      <BioPipeline v-if="project.pipeline" :steps="project.pipeline" />
 
       <ProjectEvolution
         v-if="project.groupId"

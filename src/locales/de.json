@@ -87,6 +87,7 @@
       "unspecified": "Nicht angegeben"
     },
     "categories": {
+      "bioinfo": "Bioinformatik",
       "web": "Webentwicklung",
       "ia": "KI",
       "games": "Videospiele",
@@ -241,19 +242,6 @@
         "context": "Persönliches „Schaufenster“-Projekt, das meine Fähigkeit demonstrieren soll, komplexe modulare Systeme zu entwerfen und Technologien der generativen KI (LLM/RAG) zu integrieren.",
         "duration": "Vorzeigeprojekt in Entwicklung (~200 Stunden investiert).",
         "personalContribution": "Hauptentwickler. Ich habe ein System zum dynamischen Laden von Plugins in Python entwickelt und eine Vektordatenbank (ChromaDB) implementiert, um der KI ein „Langzeitgedächtnis“ meiner lokalen Dokumente zu geben."
-      },
-      "project-8": {
-        "description": "Sprachlern-Anwendung durch Gamifizierung.",
-        "longDescription": "Webanwendung zum Lernen von 10 Wörtern pro Tag über Quiz und Wiederholungsblätter.",
-        "startDate": "September 2025",
-        "features": {
-          "0": "Gamifiziertes tägliches Lernen",
-          "1": "Intelligentes Erinnerungssystem",
-          "2": "Unterstützung für 10 Sprachen"
-        },
-        "context": "Persönliches Projekt, entstanden aus meiner eigenen Schwierigkeit, beim Sprachenlernen (Mandarin, Japanisch) konsequent zu bleiben. Ich wollte ein Werkzeug schaffen, das sich perfekt in den Alltag einfügt, ohne zeitaufwändig zu sein.",
-        "duration": "Projekt gestartet im September 2025, etwa 80 Stunden aktive Entwicklung.",
-        "personalContribution": "Alleiniger Full-Stack-Entwickler. Ich habe Symfony für die Benutzer- und Inhaltsverwaltung verwendet und Firebase integriert, um eine sofortige Synchronisierung des Fortschritts zwischen verschiedenen Geräten zu gewährleisten. Außerdem habe ich den Algorithmus zur Wortauswahl auf Basis der früheren Fehler des Benutzers entworfen."
       },
       "project-10": {
         "description": "Community-Website zur Bewertung von Videospielen, Anime und Manga.",
@@ -733,7 +721,7 @@
     "info_title": "Kontaktinformationen"
   },
   "footer": {
-    "rights": "© 2026 Mein Portfolio. Alle Rechte vorbehalten."
+    "rights": "© {year} Mein Portfolio. Alle Rechte vorbehalten."
   },
   "resume": {
     "generator_title": "PDF Portfolio Generator",
